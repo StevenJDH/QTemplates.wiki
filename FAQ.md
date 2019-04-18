@@ -8,4 +8,4 @@
 
 **Q: What programming language does this use?**
 
-**A:** The program was built using C# in Visual Studio 2017 using the 4.6.1 .Net Framework. It also uses Entity Framework 6x and an SQLite database.
+**A:** The program was built using C# in Visual Studio 2017/2019 using the 4.6.1 .Net Framework. It also uses Entity Framework 6x and an SQLite database.
