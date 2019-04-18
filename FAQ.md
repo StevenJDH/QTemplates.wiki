@@ -4,7 +4,7 @@
 
 **Q: What are the hotkeys used by QTemplates**
 
-**A:** Ctrl+T opens the template selection window just like double-clicking the system tray icon, and Ctrl+Shift+T uses the last used template. For now, the template selection window just copies the template to the clipboard, so you will have to either use Ctrl+V or Ctrl+Shift+T to paste/inject the template where you want it. Ctrl+Shift+T is not the same as Ctrl-V, since regardless of what is in the clipboard, it will still inject the last used template.
+**A:** Ctrl+T opens the template selection window and Ctrl+Shift+T uses the last used template. For now, templates are copied first to the clipboard before being injected, so you can either use Ctrl+Shift+T or Ctrl+V to paste/inject a previous template where you want it. Ctrl+Shift+T is not the same as Ctrl-V, since regardless of what is in the clipboard, it will still inject the last used template.
 
 **Q: What programming language does this use?**
 
