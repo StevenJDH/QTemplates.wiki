@@ -12,4 +12,4 @@
 
 **Q: Where are the logs located, and how are they managed?**
 
-**A:** Pre-release/release versions later than 1.0.0.19041 now support structured logging. These logs can be found by going to the `%appdata%\ASC-C\QTemplates\Logs` folder. Here in this folder is where you will find the Application.log file with the logged entries for the current day. Logs from a previous day are dated and placed into the Archived folder located, which is located as well in the Logs folder. Logs are only kept for 7 days before being deleted.
+**A:** Pre-release/release versions later than 1.0.0.19041 support structured logging. These logs can be found by going to the `%appdata%\ASC-C\QTemplates\Logs` folder. Here in this folder is where you will find the Application.log file with the logged entries for the current day. Logs from a previous day are dated and placed into the Archived folder located, which is located as well in the Logs folder. Logs are only kept for 7 days before being deleted.
